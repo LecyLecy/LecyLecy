@@ -43,7 +43,7 @@ But you can call me Adin!
 ### Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postgres,fastapi,pytorch" alt="Git, GitHub, VS Code, Docker, PostgreSQL, FastAPI, PyTorch" />
 </p>
 
 ### Hehe
