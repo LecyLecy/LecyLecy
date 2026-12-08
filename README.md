@@ -4,7 +4,7 @@
 But you can call me Adin! 
 
 
-### Data & Software Enthusiast • Computer Science Student • Technology Enthusiast
+### Data & Software Enthusiast • Computer Science Student • AI Engineer Intern
 
 <p>
   Building data-driven solutions and software applications that turn raw data into meaningful insights and practical experiences.
