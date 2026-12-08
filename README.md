@@ -55,6 +55,8 @@ But you can call me Adin!
     <source media="(prefers-color-scheme: light)" srcset="https://opencode.ai/brand/files/opencode-logo-light-square.svg" />
     <img src="https://opencode.ai/brand/files/opencode-logo-dark-square.svg" width="48" height="48" alt="OpenCode GO" />
   </picture></a>
+  <a href="https://t3.codes/" aria-label="T3 Code"><img src="https://t3.codes/apple-touch-icon.png" width="48" height="48" alt="T3 Code" /></a>
+  <a href="https://orca.dev/" aria-label="Orca"><img src="https://orca.dev/icon.png?icon.1e_4jw24bwnvz.png" width="48" height="48" alt="Orca" /></a>
 </p>
 
 ---
