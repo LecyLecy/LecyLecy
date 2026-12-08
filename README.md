@@ -46,6 +46,17 @@ But you can call me Adin!
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
 
+### Hehe
+
+<p>
+  <a href="https://chatgpt.com/" aria-label="ChatGPT"><img src="https://cdn.oaistatic.com/assets/apple-touch-icon-mz9nytnj.webp" width="48" height="48" alt="ChatGPT" /></a>
+  <a href="https://antigravity.google/" aria-label="Antigravity"><img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg" width="48" height="48" alt="Antigravity" /></a>
+  <a href="https://opencode.ai/go" aria-label="OpenCode GO"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://opencode.ai/brand/files/opencode-logo-light-square.svg" />
+    <img src="https://opencode.ai/brand/files/opencode-logo-dark-square.svg" width="48" height="48" alt="OpenCode GO" />
+  </picture></a>
+</p>
+
 ---
 
 ## 🤝 Connect With Me
